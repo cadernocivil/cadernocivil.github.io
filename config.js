@@ -1,0 +1,1 @@
+self.CONFIG={"dono": "", "firebase": {"apiKey": "AIzaSyBgmM4uJXZIWceylYn6TNXeNBhrphhg29E", "authDomain": "meu-caderno-civil.firebaseapp.com", "projectId": "meu-caderno-civil", "storageBucket": "meu-caderno-civil.firebasestorage.app", "messagingSenderId": "1075686386455", "appId": "1:1075686386455:web:5ad9fe9f5deff032726552"}};
